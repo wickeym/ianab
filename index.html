@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IANAB — I Am Not A Bird &amp; Snoring Is Natural And Beautiful</title>
+  <meta name="description" content="The public society for people who are not birds, and who believe snoring is natural and beautiful." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&family=Outfit:wght@380;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand-lockup" href="#top">
+      <img src="favicon.svg" alt="" width="36" height="36" />
+      <span>IANAB</span>
+    </a>
+    <nav class="nav">
+      <a href="#beliefs">Beliefs</a>
+      <a href="#snores">Snores</a>
+      <a href="#charter">Charter</a>
+      <a href="#library">Library</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="society-name">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__z" aria-hidden="true">
+        <span>z</span><span>z</span><span>z</span>
+      </div>
+
+      <svg class="seal" viewBox="0 0 200 200" role="img" aria-label="IANAB seal">
+        <circle cx="100" cy="100" r="96" fill="#141b2b"/>
+        <circle cx="100" cy="100" r="84" fill="#f4efe4"/>
+        <circle cx="100" cy="100" r="78" fill="none" stroke="#c9892d" stroke-width="1.5"/>
+        <path d="M100 46a28 28 0 1 0 22 11 22 22 0 1 1-22-11z" fill="#e2b04a"/>
+        <rect x="62" y="112" width="76" height="32" rx="16" fill="#e4d5c0"/>
+        <path d="M78 112c8 14 36 14 44 0" fill="none" stroke="#cbb89a" stroke-width="2"/>
+        <g fill="none" stroke="#1b2740" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M124 84h16l-16 13h16"/>
+          <path d="M144 66h12l-12 10h12"/>
+        </g>
+        <a class="seal__secret" href="https://wickeym.github.io/btanr/" aria-label="Night archive">
+          <path d="M160 52h9l-9 8h9" fill="none" stroke="#1b2740" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+        </a>
+        <circle cx="48" cy="64" r="1.7" fill="#c9892d"/>
+        <circle cx="154" cy="100" r="1.4" fill="#c9892d"/>
+      </svg>
+
+      <p class="eyebrow">Public society</p>
+      <h1 id="society-name">IANAB</h1>
+      <p class="hero__name">I Am Not A Bird<br />&amp; Snoring Is Natural And Beautiful</p>
+      <p class="lede">
+        A society for people with noses, pillows, and nothing to prove at dawn.
+        You are not a bird. Your snore is not a malfunction. It is a night song,
+        and night songs are welcome here.
+      </p>
+      <div class="cta-row">
+        <a class="btn" href="#beliefs">Read the beliefs</a>
+        <a class="btn btn--ghost" href="#snores">Admire a snore</a>
+      </div>
+    </section>
+
+    <section id="beliefs" class="section">
+      <div class="section__inner">
+        <p class="section-kicker">01 — What we hold</p>
+        <h2>Two beliefs, kept in the same bed.</h2>
+        <div class="belief-grid">
+          <article class="belief">
+            <p class="belief__num">I</p>
+            <h3>I am not a bird</h3>
+            <p>
+              You do not perch, migrate, or owe the morning a performance.
+              You have a name, a pillow, and a spine that did its best today.
+              The society begins by saying so out loud.
+            </p>
+          </article>
+          <article class="belief">
+            <p class="belief__num">II</p>
+            <h3>Snoring is natural and beautiful</h3>
+            <p>
+              A snore is the sound of a body that feels safe. It has weather,
+              phrasing, and plot. We do not shush it. We notice the shape of it
+              and say, in the morning, that it was lovely.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="snores" class="section section--night">
+      <div class="section__inner">
+        <p class="section-kicker">02 — Field guide</p>
+        <h2>A small taxonomy of beautiful noise.</h2>
+        <p class="section-lead">
+          Members listen with affection. These are the snores we already know how to love.
+        </p>
+        <div class="snore-grid">
+          <article>
+            <h3>The Kettle</h3>
+            <p>A soft simmer. Domestic. Suggests tea, and that nobody in the room is worried.</p>
+          </article>
+          <article>
+            <h3>The Sawmill</h3>
+            <p>Industrious and proud. Often hereditary. Best appreciated from the next room, with a smile.</p>
+          </article>
+          <article>
+            <h3>The Question</h3>
+            <p>Rises at the end, as if the dream asked something and the nose tried to answer kindly.</p>
+          </article>
+          <article>
+            <h3>The Duet</h3>
+            <p>Two people, one hallway, accidental harmony. The society’s highest honor goes to the pair.</p>
+          </article>
+        </div>
+
+        <div class="meter">
+          <label for="snore-meter">How grand was last night?</label>
+          <input id="snore-meter" type="range" min="0" max="4" value="2" step="1" />
+          <p id="snore-readout" aria-live="polite">The Kettle. A steady simmer. Someone in the house is at peace.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="charter" class="section">
+      <div class="section__inner charter">
+        <p class="section-kicker">03 — How we behave</p>
+        <h2>The public charter.</h2>
+        <ol>
+          <li>If someone snores, you do not make it their problem in the morning.</li>
+          <li>You may say “that was enormous” only as a compliment.</li>
+          <li>Pancakes are the official reply to a loud night.</li>
+          <li>Recordings require permission. A story does not.</li>
+          <li>Snorers are honored. The rest of us are merely lucky to have heard them.</li>
+          <li>You are not a bird. You may repeat this whenever the day gets theatrical.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="library" class="section section--paper">
+      <div class="section__inner">
+        <p class="section-kicker">04 — Bedside shelf</p>
+        <h2>Reading for people who rumble.</h2>
+        <ul class="library">
+          <li><span>Moss, L.</span> The Polite Whistle. Pillow Press.</li>
+          <li><span>Adeyemi, N.</span> Duets for Two Noses.</li>
+          <li>
+            <span><a href="https://wickeym.github.io/btanr/">Tanr, B.</a></span>
+            What the branches keep. Unpublished.
+          </li>
+          <li><span>Okonkwo, P.</span> Pancakes after a Loud Night.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="logo.svg" alt="IANAB logo" width="360" height="110" />
+    <p>I Am Not A Bird &amp; Snoring Is Natural And Beautiful</p>
+    <p class="footer__fine">
+      The public society. A few of us still keep a
+      <a href="https://wickeym.github.io/btanr/">night archive</a>.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
